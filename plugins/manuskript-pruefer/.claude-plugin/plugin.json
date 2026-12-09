@@ -1,0 +1,6 @@
+{
+  "name": "manuskript-pruefer",
+  "version": "0.2.0",
+  "description": "Drei Prüf-Agents für Sachbuch-Manuskripte: Faktencheck, Ton & Ausdruck, Strategie & roter Faden.",
+  "author": { "name": "Moritz Starcke" }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "unhobbling-audit",
+  "version": "0.1.0",
+  "description": "Prüft Anweisungen, Prompts, Tool-Beschreibungen, Skills und Agent-Harnesses auf die Anti-Patterns aus 'Unhobbling agent harnesses' (claude.dev, Dez 2026) – für Claude Chat und Cowork.",
+  "author": { "name": "Moritz" },
+  "keywords": ["prompt-audit", "harness-audit", "skills", "anti-patterns"]
+}
